@@ -218,6 +218,9 @@ CASBIN_POLICY_REFRESH_INTERVAL=20
 ROOT_ADMIN_EMAIL=admin@example.com
 ```
 
+For how policies, roles and action groups are evaluated, see
+[Authorization](./authorization.md).
+
 Initialize the Casbin policy table once:
 
 ```bash
